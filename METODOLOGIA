@@ -8,7 +8,7 @@ e apresenta os resultados em painéis interativos.
 
 - Origem dos dados: PostgreSQL hospedado no Supabase.
 - Extração: 1º de dezembro de 2026, às 20h55.
-- Arquivos: `notas.csv` e `impugnacao_rows.csv`.
+- Arquivos: `notas.csv` e `impugnacao.csv`.
 - Código de referência: [commit f7f62e1 do PinANALYTICS](https://github.com/092roberto/pinanalytics_client/commit/f7f62e131b5cd7b1aed432c7e98f14948ccad7e8).
 
 ## Recorte analítico
