@@ -2,7 +2,7 @@
 
 A base foi extraída em 01/12/2026 às 20h55. A versão de referência
 do PinANALYTICS está identificada pelo
-[commit f7f62e1](https://github.com/092roberto/pinanalytics_client/commit/f7f62e131b5cd7b1aed432c7e98f14948ccad7e8).
+[commit 590e678](https://github.com/092roberto/pinanalytics_client/commit/590e67888d1ba52ab7ea6fa7b1723a35ae25c39f).
 
 ## Recorte analítico
 
