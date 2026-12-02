@@ -6,7 +6,7 @@ em 1º de dezembro de 2026, às 20h55.
 
 ## Notas por quesito
 
-Arquivo `notas_rows (2).csv`.
+Arquivo `notas.csv`.
 
 Cada linha contém as notas dos dois bois para um quesito, em uma noite de
 uma edição. A combinação `ano`, `noite` e `n_item` identifica a observação
@@ -35,7 +35,7 @@ são registrados no arquivo de impugnações.
 
 ## Impugnações e penalidades
 
-Arquivo `impugnacao_rows.csv`.
+Arquivo `impugnacao.csv`.
 
 Cada registro informa os descontos em pontos por agremiação, edição e
 noite. A relação com o arquivo de notas usa `ano` e `noite`.
