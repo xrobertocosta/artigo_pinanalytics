@@ -15,8 +15,8 @@ a segunda noites. A terceira foi anulada pelo mesmo motivo.
 
 ## Notas e penalidades
 
-O arquivo `notas_rows (2).csv` contém as notas, os descartes e as
-pontuações por quesito. O arquivo `impugnacao_rows.csv` contém as
+O arquivo `notas.csv` contém as notas, os descartes e as
+pontuações por quesito. O arquivo `impugnacao.csv` contém as
 penalidades por edição, noite e agremiação. Quando há penalidade
 registrada, o PinANALYTICS desconta o valor da pontuação final da
 agremiação na noite correspondente. Nas edições com noite anulada,
